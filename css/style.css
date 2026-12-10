@@ -1,0 +1,100 @@
+/* Style général */
+body {
+    font-family: Arial, sans-serif;
+    width: 900px;
+    margin: 20px auto;
+}
+
+/* En-tête */
+#header {
+    border: 2px solid #f4874b;
+    padding: 10px;
+    height: 80px;
+    text-align: center;
+}
+#header h1 {
+    color: #f4874b;
+}
+.logo-header {
+    float: right;
+    width: 80px;
+    height: 80px;
+}
+
+/* Conteneur du menu et du corps */
+#conteneur {
+    border: 1px solid #4472c4;
+    margin-top: 10px;
+    overflow: hidden;
+}
+
+/* Menu à gauche */
+#menu {
+    float: left;
+    width: 160px;
+    padding: 10px;
+    border-right: 1px solid #4472c4;
+    min-height: 500px;
+}
+#menu a {
+    display: block;
+    margin: 20px 0;
+    padding: 10px;
+    border-radius: 50%;
+    text-align: center;
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    border: 1px solid #333;
+}
+.menu1 { background-color: #4472c4; }
+.menu2 { background-color: red; }
+.menu4 { background-color: #00b050; }
+.menu5 { background-color: #ffc000; }
+
+/* Corps (partie centrale) */
+#corps {
+    margin-left: 190px;
+    padding: 10px;
+}
+
+/* Formulaire */
+.formulaire td {
+    padding: 6px;
+}
+
+/* Tableau des données */
+.liste {
+    width: 100%;
+    border-collapse: collapse;
+}
+.liste th {
+    background-color: #c55a11;
+    color: white;
+    padding: 5px;
+}
+.liste td {
+    border: 1px solid #9dc3e6;
+    padding: 5px;
+}
+
+/* Total */
+.total {
+    font-style: italic;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* Pied de page */
+#footer {
+    border: 2px solid green;
+    margin-top: 10px;
+    padding: 10px;
+    text-align: center;
+    color: green;
+    font-weight: bold;
+}
+.logo-footer {
+    width: 30px;
+    height: 30px;
+}
