@@ -21,4 +21,5 @@ mysqli_close($conn);
 
 // Retour à la page d'enregistrement
 header("Location: index.php?page=enregistrement");
+exit();
 ?>

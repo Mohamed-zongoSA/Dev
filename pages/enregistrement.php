@@ -7,7 +7,8 @@ include("fonctions.php");
 <!-- Menu 2 : formulaire d'enregistrement -->
 <h2>ENREGISTREMENT PERSONNEL</h2>
 
-<form action="ajouter.php" method="post">
+<!-- autocomplete="off" : le navigateur ne remplit pas les champs automatiquement -->
+<form action="ajouter.php" method="post" autocomplete="off">
     <table class="formulaire">
         <tr>
             <td>Saisir votre nom :</td>
@@ -23,7 +24,7 @@ include("fonctions.php");
         </tr>
         <tr>
             <td>Saisir votre Password :</td>
-            <td><input type="password" name="password" required></td>
+            <td><input type="password" name="password" autocomplete="new-password" required></td>
         </tr>
         <tr>
             <td>Saisir Montant Contribution :</td>
