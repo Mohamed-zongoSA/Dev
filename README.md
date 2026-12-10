@@ -8,7 +8,7 @@
 
 La base `entreprise` et la table `personnel` sont créées automatiquement
 par la fonction `creerBase()` (fichier `creer_base.php`) au premier chargement,
-avec 10 lignes d'exemple.
+avec une ligne d'exemple.
 
 ## Fichiers
 - `index.php` : page principale (inclusion des pages)
